@@ -50,6 +50,7 @@ and can control it:
     ### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (bluefox) Removed usage of process.env (ping on Windows)
 - (@GermanBluefox) Do not log 'not power-on' (error 7) of getVolumeInformation when the TV is in standby (#386)
 
